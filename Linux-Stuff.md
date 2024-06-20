@@ -1,4 +1,17 @@
-# Installing Cockpit and plugins on Ubuntu 22.04
+# > Linux Cheatsheet
+
+**Turn a script into an executable**
+```
+chmod +x {scriptname}
+```
+
+
+## **Extra Info**
+[Example Link](Example.com)
+***
+
+***
+# > Installing Cockpit and plugins on Ubuntu 22.04
 ***
 
 **Update and Upgrade**
@@ -62,7 +75,7 @@ make
 
 
 ***
-# Installing MailCow
+# > Installing MailCow
 ***
 
 **Update and Upgrade**
