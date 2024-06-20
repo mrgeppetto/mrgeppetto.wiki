@@ -19,7 +19,7 @@
     sudo apt install cockpit-networkmanager
 ```
 
-[Cockpit Certificates](https://github.com/cockpit-project/cockpit-certificates)
+
 
 ```
 sudo apt install make
@@ -42,10 +42,11 @@ curl -sSL https://repo.45drives.com/setup -o setup-repo.sh
 sudo bash setup-repo.sh
 
 
-***
-**Extra Info**
 
-https://cockpit-project.org/applications
+# **Extra Info**
 
+[Cockpit Project](https://cockpit-project.org/applications)
+
+[Cockpit Certificates](https://github.com/cockpit-project/cockpit-certificates)
 
 
