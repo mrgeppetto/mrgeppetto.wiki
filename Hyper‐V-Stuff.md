@@ -179,5 +179,7 @@ Error 1: Improper shutdown causes unclean filesystem forcing read-only access
 
 [System Rescue](https://www.system-rescue.org/)
 
+[Chntpw Wiki](https://en.wikipedia.org/wiki/Chntpw)
+
 
 
