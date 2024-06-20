@@ -1,4 +1,4 @@
-#### Installing Cockpit on Ubuntu 22.04
+# Installing Cockpit on Ubuntu 22.04
 ***
 
 **Update and Upgrade**
@@ -43,7 +43,7 @@ sudo bash setup-repo.sh
 
 
 
-# **Extra Info**
+## **Extra Info**
 
 [Cockpit Project](https://cockpit-project.org/applications)
 
