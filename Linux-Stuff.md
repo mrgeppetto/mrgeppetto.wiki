@@ -20,6 +20,7 @@
 ```
 
 
+**Install certificates**
 
 ```
 sudo apt install make
@@ -33,14 +34,19 @@ make
 
 **Cockpit-Navigator**
 
-wget https://github.com/45Drives/cockpit-navigator/releases/download/v0.5.10/cockpit-navigator_0.5.10-1focal_all.deb
+```
+    wget https://github.com/45Drives/cockpit-navigator/releases/download/v0.5.10/cockpit-navigator_0.5.10-1focal_all.deb
+```
 
-sudo apt install ./cockpit-navigator_0.5.10-1focal_all.deb
-or
-curl -sSL https://repo.45drives.com/setup -o setup-repo.sh
+```
+    sudo apt install ./cockpit-navigator_0.5.10-1focal_all.deb
+    or
+    curl -sSL https://repo.45drives.com/setup -o setup-repo.sh
+```
 
-sudo bash setup-repo.sh
-
+```
+    sudo bash setup-repo.sh
+````
 
 
 ## **Extra Info**
