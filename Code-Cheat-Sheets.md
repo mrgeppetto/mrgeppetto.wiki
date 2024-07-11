@@ -9,21 +9,24 @@ Widgets = Controls i.e buttons, labels etc..
 ```
 pack() = groups widgets together,  
 
+Example:
 
 My_Label = ttkb.Label(text = "Hello World")
 My_Label.pack()
 
 ```
 
-Need to create KDS rootkey for microsoft group distribution service
-
-10 hour delay -- (use _-EffectiveImmediately_ or _-Effectivetime_ to bypass delay)
+**.geometry**
 ```
-PS: Add-KdsRootKey
+.geometry = Allows you to set the size of the window
+
+Example:
+root = ttkb.Window(themename = 'litera')
+root.geometry('400x400')                # widthxheight
 
 
 ```
-**Install service account**
+**New Info Here**
 
 
 
