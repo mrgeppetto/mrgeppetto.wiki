@@ -32,7 +32,8 @@ root.geometry('400x400')                # widthxheight
 
 ## **Sources**
 
-[Tkinter Bootstrap](https://ttkbootstrap.readthedocs.io/en/latest/api/localization/#ttkbootstrap.localization.msgs.initialize_localities)
+[Tkinter Bootstrap Stylings](https://ttkbootstrap.readthedocs.io/en/latest/api/localization/#ttkbootstrap.localization.msgs.initialize_localities)
+[Tkinter Bootstrap Modules](https://ttkbootstrap.readthedocs.io/en/latest/api/validation/)
 
 ***
 
